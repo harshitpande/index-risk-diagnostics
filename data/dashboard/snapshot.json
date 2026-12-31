@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "current_regime": "Pullback",
-  "days_in_regime": 52,
-  "realized_vol": 0.1395166537429101,
-  "drawdown": -0.04002123704527627,
-  "reasoning": "Classified Pullback: drawdown of -4.0% is in the shallow (\u2265 -5%) band, with volatility of 14.0% in the elevated (12%\u201325%) band \u2014 a normal-risk correction, not systemic stress.",
+  "days_in_regime": 53,
+  "realized_vol": 0.1403043198130925,
+  "drawdown": -0.04747319368277279,
+  "reasoning": "Classified Pullback: drawdown of -4.7% is in the shallow (\u2265 -5%) band, with volatility of 14.0% in the elevated (12%\u201325%) band \u2014 a normal-risk correction, not systemic stress.",
   "signals": {
     "stress": false,
     "crisis": false,
